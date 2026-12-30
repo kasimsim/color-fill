@@ -30,3 +30,7 @@ Type a hex or RGB value, drag the sliders, or pick a preset.
 **Color brightness** changes the color itself. **Screen brightness** changes the display's backlight, and is restored when you quit. It only appears on displays that support it.
 
 Your last color is remembered, and the display stays awake while the app is open.
+
+## License
+
+[MIT](LICENSE)
